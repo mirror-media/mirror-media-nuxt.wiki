@@ -1,3 +1,7 @@
+<details>
+<summary>Features</summary>
+<p>
+
 # Features
 ## 純文字連結
 ### 「訂閱鏡週刊」連結
@@ -90,6 +94,14 @@
   - action: `click`
   - category: `footer`
   - label: `footer email`
+
+</p>
+</details>
+
+<details>
+<summary>Specs</summary>
+<p>
+
 # Specs
 ## 純文字連結
 ### 「訂閱鏡週刊」連結
@@ -186,3 +198,6 @@
     - action: `click`
     - category: `footer`
     - label: `footer email`
+
+</p>
+</details>
