@@ -40,7 +40,7 @@ WIP
   ```vue
   // Foo.vue
   <template>
-    <div class="foo">
+    <div class="foo" />
   </template>
 
   <style scoped>
