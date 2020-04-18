@@ -8,7 +8,7 @@ WIP
 # Jest
 ## [jest-transform-stub](https://github.com/eddyerburgh/jest-transform-stub)
 - 目的：替代 component 中的 assets（如 images）。
-- 使用原因：Jest 測試環境中的 Vue Single File Component 並不會過 webpack，故 assets 無法正常解析。
+- 使用原因：Jest 測試環境中的 Vue Single File Component 並不會過 webpack，故 assets 無法正常解析，而 assets 並不是我們在測試中會關心的部分，故使用 stub 替代掉。
   ```vue
   // Foo.vue
   <template>
