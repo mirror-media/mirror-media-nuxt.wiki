@@ -1,6 +1,7 @@
 # Guidelines & Workflows
 
 # css
+- 沒有根據 `font-size` 調整元素尺寸的需求，因此不要用 `rem` 或 `em`。
 ## media queries
 styles 的撰寫為 mobile-first。
 ```css
