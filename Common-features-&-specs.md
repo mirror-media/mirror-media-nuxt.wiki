@@ -4,7 +4,7 @@
 [市佔率參考來源](https://gs.statcounter.com/browser-market-share/mobile/taiwan)
 * iOS Safari
 * Android Chrome
-* Android Browser
+* Android Browser/Webview
 * Samsung Internet (待確認)
 * Opera (待確認)
 * UC Browser (待確認)
