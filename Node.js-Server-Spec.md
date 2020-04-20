@@ -1,1 +1,8 @@
-Node.js 版本： 12 以上
+* Node.js 版本限制： 12 以上 (新改動/必要/待實作)
+* npm 版本限制： 6 以上 (新改動/必要/待實作)
+* pm2 process manager: 需達到 cluster 功能 (新改動/必要/待實作)
+* 支援 http2：可能是透過 nginx 達成 (新改動/建議可以有/待實作)
+* response header 處理 (必要/待實作)
+* redis：部分第三方 API 使用 (必要/待實作) / 頁面 html cache (待確認)
+* 4xx, 5xx 頁面 (必要/待實作)
+* 錯誤處理 (必要/待實作)
