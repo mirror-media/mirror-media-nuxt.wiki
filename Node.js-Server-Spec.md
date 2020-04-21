@@ -36,17 +36,22 @@
     1. Cache-Control: public, max-age=2592000 (30天)
 
 * 所有透過 FE API 的 response：
-* 文章 /story, /story/amp, /app 頁面 html：
+* 文章 /story, /story/amp, /app 等內容用頁面 html：
     1. Cache-Control: public, max-age=600 （1小時）
 
 * preview 頁面 html（給 cms 用）：
-    1. Cache-Control: no-store
+    1. Cache-Control: no-cache, no-store, must-revalidate
+    2. Expires: 0
 
-* 首頁, section, category, topic 頁面 html：
-    1. Cache-Control: public, max-age=0
 
+* 首頁, section, category, topic 等列表用頁面 html：
 * 任何 response 錯誤：
-    1. Cache-Control: no-cache
+    1. Cache-Control: public, no-cache
+
+* 任何 html 的 response：
+    1. Content-Type: text/html
+    2. Server: express version 資訊、vue-server-renderer version 資訊（用途？）
+
 
 ## 其他
 * Node.js 版本限制： 12 以上 (新改動/必要/待實作)
