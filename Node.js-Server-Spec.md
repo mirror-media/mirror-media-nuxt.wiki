@@ -1,5 +1,5 @@
 ## response header 處理 (必要/待實作)
-現行規則：
+### 現行規則：
 
 * FE API 取 JSON 檔案：
     1. Cache-Control: public, max-age=600
@@ -15,12 +15,12 @@
 * API 過 Redis：
     1. Cache-Control: public, max-age=300
 
-* preview 頁面（給 cms 用）：
+* preview 頁面 html（給 cms 用）：
     1. Cache-Control: no-cache, no-store, must-revalidate
     2. Pragma: no-cache
     3. Expires: 0
 
-* 非 preview 頁面：
+* 非 preview 頁面 html：
     1. Cache-Control: public, max-age=600
 
 * 任何 html 的 response：
@@ -30,6 +30,23 @@
 * 任何 response 錯誤：
     1. Cache-Control: no-cache
 
+### 未來改動：
+
+* 靜態資源 `assets`：
+    1. Cache-Control: public, max-age=2592000 (30天)
+
+* 所有透過 FE API 的 response：
+* 文章 /story, /story/amp, /app 頁面 html：
+    1. Cache-Control: public, max-age=600 （1小時）
+
+* preview 頁面 html（給 cms 用）：
+    1. Cache-Control: no-store
+
+* 首頁, section, category, topic 頁面 html：
+    1. Cache-Control: public, max-age=0
+
+* 任何 response 錯誤：
+    1. Cache-Control: no-cache
 
 ## 其他
 * Node.js 版本限制： 12 以上 (新改動/必要/待實作)
