@@ -1,3 +1,37 @@
+## response header 處理 (必要/待實作)
+現行規則：
+
+* FE API 取 JSON 檔案：
+    1. Cache-Control: public, max-age=600
+
+* FE API 接第三方 Oath API：
+    1. Cache-Control: public, max-age=300
+
+* 其他 FE API：
+    1. Access-Control-Allow-Origin: *
+    2. Access-Control-Allow-Headers: X-Requested-With
+    3. Cache-Control: public, max-age=600
+
+* API 過 Redis：
+    1. Cache-Control: public, max-age=300
+
+* preview 頁面（給 cms 用）：
+    1. Cache-Control: no-cache, no-store, must-revalidate
+    2. Pragma: no-cache
+    3. Expires: 0
+
+* 非 preview 頁面：
+    1. Cache-Control: public, max-age=600
+
+* 任何 html 的 response：
+    1. Content-Type: text/html
+    2. Server: express version 資訊、vue-server-renderer version 資訊（用途？）
+
+* 任何 response 錯誤：
+    1. Cache-Control: no-cache
+
+
+## 其他
 * Node.js 版本限制： 12 以上 (新改動/必要/待實作)
 * npm 版本限制： 6 以上 (新改動/必要/待實作)
 * pm2 process manager: 需達到 cluster 功能 (新改動/必要/待實作)
