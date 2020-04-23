@@ -2,6 +2,24 @@
 
 # css
 - 沒有依 `font-size` 調整元素尺寸的需求，因此不要用 `rem` 或 `em`。
+- 唯有必要加 parent selector `&` 時，才加：
+  ```sass
+  // bad
+  .block
+    max-width: 800px
+    & .wrapper
+      display: flex
+    &__title
+      font-size: 40px
+
+  // good
+  .block
+    max-width: 800px
+    .wrapper
+      display: flex
+    &__title
+      font-size: 40px
+  ```
 
 ## media queries
 styles 的撰寫為 mobile-first：
