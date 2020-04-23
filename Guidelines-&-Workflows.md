@@ -1,9 +1,10 @@
 # Guidelines & Workflows
 
 # css
-- 沒有根據 `font-size` 調整元素尺寸的需求，因此不要用 `rem` 或 `em`。
+- 沒有依 `font-size` 調整元素尺寸的需求，因此不要用 `rem` 或 `em`。
+
 ## media queries
-styles 的撰寫為 mobile-first。
+styles 的撰寫為 mobile-first：
 ```css
 /* css properties of mobile */
 
@@ -26,8 +27,29 @@ styles 的撰寫為 mobile-first。
 }
 ```
 
-## 集中式寫法
-WIP
+不要在最上層使用 `@media`，改使用 Sass 支持的選擇器內 `@media`，以便理解與修改：
+```sass
+// bad
+.block1
+  color: #fff
+.block2
+  max-width: 320px
+@media (min-width: 768px)
+  .block1
+    color: #000
+  .block2
+    max-width: 800px
+
+// good
+.block1
+  color: #fff
+  @media (min-width: 768px)
+    color: #000
+.block2
+  max-width: 320px
+  @media (min-width: 768px)
+    max-width: 800px
+```
 
 # git
 ## flow
