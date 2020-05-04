@@ -23,27 +23,64 @@
 
 ## media queries
 styles 的撰寫為 mobile-first：
-```css
-/* css properties of mobile */
+自 [#19](https://github.com/mirror-media/mirror-media-nuxt/pull/19) 後，請使用統一的 SASS breakpoints mixin 來做 media queries，保持一致性。
+  - 使用方式參考：
+    ```sass
+    /* css properties of mobile */
+    #test
+      color: red
 
-/* NOT A DEFAULT QUERY, add when we want to handle landscapes */
-@media (min-width: 576px) and (max-width: 767.98px) {
-  /* css properties of landscapes */
-}
+    /* NOT A DEFAULT QUERY, add when we want to handle landscapes */
+    @include media-breakpoint-only(sm)
+      #test
+        color: green
 
-@media (min-width: 768px) {
-  /* css properties of tablets */
-}
+    @include media-breakpoint-up(md)
+      #test
+        color: blue
 
-/* NOT A DEFAULT QUERY, add when we want to handle bigger tablets */
-@media (min-width: 768px) and (max-width: 1199.98px) {
-  /* css properties of bigger tablets */
-}
+    /* NOT A DEFAULT QUERY, add when we want to handle bigger tablets */
+    @include media-breakpoint-only(md)
+      #test
+        color: black
 
-@media (min-width: 1200px) {
-  /* css properties of desktops */
-}
-```
+    @include media-breakpoint-up(xl)
+      #test
+        color: purple
+    ```
+  - 對應之 css 輸出：
+    ```css
+    /* css properties of mobile */
+    #test {
+      color: red;
+    }
+
+    /* NOT A DEFAULT QUERY, add when we want to handle landscapes */
+    @media (min-width: 576px) and (max-width: 767.98px) {
+      #test {
+        color: green;
+      }
+    }
+
+    @media (min-width: 768px) {
+      #test {
+        color: blue;
+      }
+    }
+
+    /* NOT A DEFAULT QUERY, add when we want to handle bigger tablets */
+    @media (min-width: 768px) and (max-width: 1199.98px) {
+      #test {
+        color: black;
+      }
+    }
+
+    @media (min-width: 1200px) {
+      #test {
+        color: purple;
+      }
+    }
+    ```
 
 不要在最上層使用 `@media`，改使用 Sass 支持的選擇器內 `@media`，以便理解與修改：
 ```sass
@@ -52,7 +89,7 @@ styles 的撰寫為 mobile-first：
   color: #fff
 .block2
   max-width: 320px
-@media (min-width: 768px)
+@include media-breakpoint-up(md)
   .block1
     color: #000
   .block2
@@ -61,11 +98,11 @@ styles 的撰寫為 mobile-first：
 // good
 .block1
   color: #fff
-  @media (min-width: 768px)
+  @include media-breakpoint-up(md)
     color: #000
 .block2
   max-width: 320px
-  @media (min-width: 768px)
+  @include media-breakpoint-up(md)
     max-width: 800px
 ```
 
