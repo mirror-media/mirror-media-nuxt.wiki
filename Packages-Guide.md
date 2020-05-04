@@ -4,6 +4,10 @@
 # Nuxt
 ## [@nuxtjs/google-analytics](https://github.com/nuxt-community/analytics-module)
 WIP
+## [@nuxtjs/axios](https://github.com/nuxt-community/axios-module)
+WIP
+## [@nuxtjs/style-resources](https://github.com/nuxt-community/style-resources-module)
+WIP
 
 # Jest
 ## [jest-transform-stub](https://github.com/eddyerburgh/jest-transform-stub)
