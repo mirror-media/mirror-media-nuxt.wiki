@@ -27,12 +27,12 @@
     - label: `latest`
 - 圖片區
   - 有一個 `img` tag
-    - 因搭配 vue-lazyload，故 `v-lazy` 應為自 props `imgSrc` 之值。
+    - 因搭配 vue-lazyload，故 `data-src` 應為 props `imgSrc` 之值。
   - 有一個 `span` tag
-    - `textContent` 應為自 props `imgText` 之值。
-    - backgroubColor 應為自 props `imgTextBackgroundColor` 之值。
+    - `textContent` 應為 props `imgText` 之值。
+    - backgroubColor 應為 props `imgTextBackgroundColor` 之值。
 - 文字資訊區
   - 有一個 `h1` tag
-    - `textContent` 應為自 props `title` 之值。
+    - `textContent` 應為 props `title` 之值。
   - 有一個 `p` tag
-    - `textContent` 應為自 props `description` 之值。
+    - `textContent` 應為 props `description` 之值。
