@@ -31,6 +31,7 @@
   - 有一個 `span` tag
     - `textContent` 應為 props `imgText` 之值。
     - backgroudColor 應為 props `imgTextBackgroundColor` 之值。
+      - 需注意 vue 的 style binding 會將 hex 自動轉換為 rgb。
 - 文字資訊區
   - 有一個 `h1` tag
     - `textContent` 應為 props `title` 之值。
