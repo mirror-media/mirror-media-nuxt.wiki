@@ -30,7 +30,7 @@
     - 因搭配 vue-lazyload，故 `data-src` 應為 props `imgSrc` 之值。
   - 有一個 `span` tag
     - `textContent` 應為 props `imgText` 之值。
-    - backgroubColor 應為 props `imgTextBackgroundColor` 之值。
+    - backgroudColor 應為 props `imgTextBackgroundColor` 之值。
 - 文字資訊區
   - 有一個 `h1` tag
     - `textContent` 應為 props `title` 之值。
