@@ -1,1 +1,36 @@
-WIP
+# Features
+## UIArticleListItem
+- 可以接受一個自訂連結，使得整塊 list item 被點擊後有導引至其他頁的行為。
+- 點擊時需送出以下 GA event：
+  - action: `click`
+  - category: `listing`
+  - label: `latest`
+- 圖片區
+  - 可以顯示一張圖片。
+    - 圖片必須可以 lazyload。
+  - 圖片左下角可以配有一輔助文字區塊，且此區塊可有不同底色。
+- 文字資訊區
+  - 可以顯示大標，不限字數與行數。
+  - 可以顯示文字敘述，限定最多三行，多則以 `...` 處理。
+  - （供廣告使用）可以接受不同的底色。
+
+# Specs
+## UIArticleListItem
+- 有一個 `a` tag
+  - `href` 應為自 props `href` 之值。
+- trigger `click` event 時：
+  - 需送出以下 GA event：
+    - action: `click`
+    - category: `listing`
+    - label: `latest`
+- 圖片區
+  - 有一個 `img` tag
+    - 因搭配 vue-lazyload，故 `v-lazy` 應為自 props `imgSrc` 之值。
+  - 有一個 `span` tag
+    - `textContent` 應為自 props `imgText` 之值。
+    - backgroubColor 應為自 props `imgTextBackgroundColor` 之值。
+- 文字資訊區
+  - 有一個 `h1` tag
+    - `textContent` 應為自 props `title` 之值。
+  - 有一個 `p` tag
+    - `textContent` 應為自 props `description` 之值。
