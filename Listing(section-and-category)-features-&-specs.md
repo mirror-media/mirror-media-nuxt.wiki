@@ -34,6 +34,7 @@
       - 需注意 vue 的 style binding 會將 hex 自動轉換為 rgb。
 - 文字資訊區
   - 有一個 `h1` tag
-    - `textContent` 應為 props `title` 之值。
+    - `textContent` 應為 props `infoTitle` 之值。
   - 有一個 `p` tag
-    - `textContent` 應為 props `description` 之值。
+    - `textContent` 應為 props `infoDescription` 之值。
+  - backgroudColor 應為 props `infoBackgroundColor` 之值。
