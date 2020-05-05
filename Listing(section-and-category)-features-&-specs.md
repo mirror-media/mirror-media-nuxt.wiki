@@ -1,5 +1,5 @@
 # Features
-## UIArticleListItem
+## 文章 list item
 - 可以接受一個自訂連結，使得整塊 list item 被點擊後有導引至其他頁的行為。
 - 點擊時需送出以下 GA event：
   - action: `click`
@@ -15,9 +15,11 @@
   - （供廣告使用）可以接受不同的底色。
 
 # Specs
-## UIArticleListItem
-- 有一個 `a` tag
-  - `href` 應為自 props `href` 之值。
+## 文章 list item
+- 有一個 `div` tag
+  - 點擊時判斷 props `href` 之值：
+    - 若為 `'^https?://'` 則另開網頁，網址為 props `href`。
+    - 否則 `router.push(href)`
 - trigger `click` event 時：
   - 需送出以下 GA event：
     - action: `click`
