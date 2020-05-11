@@ -7,7 +7,7 @@
 <template>
   <div>
     <client-only>
-      <infinite-loading>
+      <infinite-loading @infinite="infiniteHandler">
         <!-- provide empty slot if we want to disable load messages locally -->
         <!-- see: https://peachscript.github.io/vue-infinite-loading/guide/configure-load-msg.html#via-slot-sepcial-attribute -->
         <div slot="spinner" />
@@ -26,6 +26,11 @@ export default {
   components: {
     InfiniteLoading,
   },
+  methods: {
+    infiniteHandler() {
+      // do something
+    }
+  }
 }
 </script>
 
