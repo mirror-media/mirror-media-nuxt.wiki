@@ -3,6 +3,7 @@
 
 # Vue
 ## [vue-infinite-loading](https://github.com//PeachScript/vue-infinite-loading)
+- 顧及 package size([minified + gzipped: 6.9 KB](https://bundlephobia.com/result?p=vue-infinite-loading@2.4.5))，不以 install plugin globally 的方式載入，而以 use locally 的方式使用：
 ```vue
 <template>
   <div>
