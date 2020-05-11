@@ -1,6 +1,37 @@
 # Packages
 本頁維護此 repo 有使用到的 packages，其用法、設定與使用情境等，協助開發者快速熟悉其使用方式與使用目的。
 
+# Vue
+## [vue-infinite-loading](https://github.com//PeachScript/vue-infinite-loading)
+```vue
+<template>
+  <div>
+    <client-only>
+      <infinite-loading>
+        <!-- provide empty slot if we want to disable load messages locally -->
+        <!-- see: https://peachscript.github.io/vue-infinite-loading/guide/configure-load-msg.html#via-slot-sepcial-attribute -->
+        <div slot="spinner" />
+        <div slot="no-more" />
+        <div slot="no-results" />
+        <div slot="error" />
+      </infinite-loading>
+    </client-only>
+  </div>
+</template>
+
+<script>
+import InfiniteLoading from 'vue-infinite-loading'
+
+export default {
+  components: {
+    InfiniteLoading,
+  },
+}
+</script>
+
+<style lang="sass" scoped></style>
+```
+
 # Nuxt
 ## [@nuxtjs/google-analytics](https://github.com/nuxt-community/analytics-module)
 WIP
