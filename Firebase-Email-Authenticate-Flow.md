@@ -1,5 +1,5 @@
 ```
- Firebase Authenticate with Firebase Using Email Link flow.``
+ Firebase Authenticate with Firebase Using Email Link flow.
  For more info: https://firebase.google.com/docs/auth/web/email-link-auth
 
  1. https://website/login            firebase.auth.sendSignInLinkToEmail("example@example.com")
