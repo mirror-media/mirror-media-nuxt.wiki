@@ -1,6 +1,6 @@
 ```
 Firebase Authenticate with Firebase Using Email Link flow.
-For more info: https://firebase.google.com/docs/auth/web/email-link-auth
+For more info: https://firebase.google.com/docs/auth/web/email+link+auth
 
 1. https://website/login            firebase.auth.sendSignInLinkToEmail("example@example.com")
                                                               +
@@ -31,15 +31,15 @@ For more info: https://firebase.google.com/docs/auth/web/email-link-auth
                                                 |                   |                   v
                                                 |                   +-------->  sign in with email successfully
                                                 |                    with firebase.auth.signInWithEmailLink("example@example.com", window.location.href)
-                                                |                            is member create their profile already?
-                                                |                                               +          +
-                                                |                                            No |          | Yes
-                                                |                                               |          +---------------+
-                                                |                                               |                          |
-                                                |                                               v                          |
-4. https://website/createProfile                |                                 create profile through saleor API        |
-                                                |                                               +                          |
-                                                |                                               v                          |
-5. https://website/                             +---------------------------------------->  home page  <-------------------+
+                                                |                                               +
+                                                |                                               |
+                                                |                                               |
+                                                |                                               |
+                                                |                                               |
+                                                |                                               |
+                                                |                                               |
+                                                |                                               |
+                                                |                                               v
+5. https://website/                             +---------------------------------------->  home page
 
 ```
