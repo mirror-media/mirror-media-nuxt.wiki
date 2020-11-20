@@ -40,6 +40,6 @@ For more info: https://firebase.google.com/docs/auth/web/email+link+auth
                                                 |                                               |
                                                 |                                               |
                                                 |                                               v
-5. https://website/                             +---------------------------------------->  home page
+4. https://website/                             +---------------------------------------->  home page
 
 ```
