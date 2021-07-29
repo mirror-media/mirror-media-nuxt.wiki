@@ -15,4 +15,4 @@
     - 格式：`https://${branch-name}--60ffe53732f434003b973253.chromatic.com`
       - 以 `dev` branch 為例：https://dev--60ffe53732f434003b973253.chromatic.com
   - mirror-media-nuxt 是如何跟 Chromatic 連動的：
-    - 有串 [GitHub Actions](https://github.com/mirror-media/mirror-media-nuxt/blob/dev/.github/workflows/chromatic.yml)，每個 branch 被 push 時都會觸發 build and publish storybook to chromantic。
+    - 有串 [GitHub Actions](https://github.com/mirror-media/mirror-media-nuxt/blob/dev/.github/workflows/chromatic.yml)，每個 branch 被 push 時都會觸發 build and publish storybook to chromatic。
